@@ -1,0 +1,1 @@
+# Gateway-Modbus-RTU-MQTT-Dashboard-Arquitectura
